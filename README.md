@@ -12,6 +12,8 @@ There are no strong labels available for the ESC-50 dataset. Assuming the event 
 
 Note: The ESC-50 version as published in the [HEAR benchmark](https://github.com/hearbenchmark) was used, this is the same data as in the original release, only the fold numbering is different (0 vs 1 indexed).
 
+The DMix datasets used in [1] are also published on [Zenodo](https://zenodo.org/records/24831739). The DMultiMix dataset was generated on-the-fly during evaluations from the JSON recipes.
+
 ## Repository Overview
 
 - `desed_mix.generation`: deterministic single- and multi-event recipe
